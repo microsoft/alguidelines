@@ -157,7 +157,7 @@ References
 1. [NAV Course 50534][anchor2] Finance Essentials in Microsoft Dynamics NAV 2013, Chapter 3: "General Journals".
 2. [NAV Course 50435][anchor3] Application Setup in Microsoft Dynamics NAV 2013, Chapter 5: "Set up Journal Templates and Batches"
 3. [Test reports][anchor4] Definition on MSDN.
-4. [Microsoft Dynamics NAV 2009: Using the journals and entries in a custom application][anchor5] Blog article by Mark Brummel
+4. [Microsoft Dynamics NAV 2009: Using the journals and entries in a custom application][anchor5] Blog article by Marije Brummel
 5. [Search result for "Journal+NAV" ][anchor6]Various topics on MSDN 
 
 ## Related Pattern: Standard Journal 
