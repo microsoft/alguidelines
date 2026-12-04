@@ -156,11 +156,11 @@ Pattern evangelists:
 
 * Eric Wauters (waldo), iFacto, PRS
 * Gary Winter, agiles, PRS
-* Mark Brummel, Brummel Dynamics Services, PRS
+* Marije Brummel, Brummel Dynamics Services, PRS
 * Mike Doster, Mergetool
 * Søren Klemmensen, 360 Visibility, PRS
 
-And last but not least, we have collaborated with Plataan who hired Eric Wauters from ifacto and Mark Brummel from Brummel Dynamics Services and PRS, to publish on video some of our patterns. 
+And last but not least, we have collaborated with Plataan who hired Eric Wauters from ifacto and Marije Brummel from Brummel Dynamics Services and PRS, to publish on video some of our patterns. 
 
 
 
